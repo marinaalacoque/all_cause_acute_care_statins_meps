@@ -1,0 +1,37 @@
+# R environment and project files
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Documents, presentations and PDFs
+*.docx
+*.pptx
+*.xlsx
+*.pdf
+~*.docx
+~*.pptx
+~*.xlsx
+
+# Temporary and local debug files
+*.tmp
+*.ps1
+Thumbs.db
+.DS_Store
+
+# Data and results directories (MEPS PUFs, analytic datasets, outputs)
+Data/
+Results/
+Example/
+_arquivo_versoes_anteriores/
+
+# Standalone helper/formatting scripts
+build_final_technical_report.py
+create_word_document.py
+generate_forest_plot.py
+scratch_table1.R
